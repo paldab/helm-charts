@@ -51,7 +51,7 @@ common:
         commafeed:
           image:
             repository: athou/commafeed
-            tag: "5.11.0-h2"
+            tag: "7.3.2-h2"
 
           resources:
             requests:

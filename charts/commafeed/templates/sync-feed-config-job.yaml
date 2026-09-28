@@ -3,7 +3,6 @@ apiVersion: batch/v1
 kind: CronJob
 metadata:
   name: sync-feeds-job
-  namespace: commafeed
   annotations:
     config-checksum: "{{ $feedConfigSHA }}"
 spec:
